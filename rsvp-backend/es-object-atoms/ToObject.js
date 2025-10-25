@@ -1,6 +1,6 @@
 'use strict';
 
-var $Object = require('./');
+var $Object = require('.');
 var RequireObjectCoercible = require('./RequireObjectCoercible');
 
 /** @type {import('./ToObject')} */
